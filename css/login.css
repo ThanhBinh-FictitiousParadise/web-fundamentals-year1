@@ -1,0 +1,148 @@
+* {
+	margin: 0;
+	padding: 0;
+	font-family: arial;
+	font-size: 13px;
+	color: white;
+}
+
+button:focus {
+	outline: none;
+}
+
+:root {
+	--primary-color: #0044ff;
+	--menu-item-color: #0449f9;
+	--product-item-border: #70f7fe;
+}
+
+body,
+html {
+	height: 100%;
+}
+
+.bg {
+	/* The image used */
+	background-image: url("../images/Plain-Blue-Wallpapers.jpg");
+
+	/* Add the blur effect */
+	/* filter: blur(8px);
+	-webkit-filter: blur(8px); */
+	background-position: top;
+
+	/* Full height */
+	height: 100%;
+	z-index: -1;
+
+	/* Create the parallax scrolling effect */
+	background-attachment: fixed;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+
+.success-box {
+	background-color: rgb(57, 188, 239);
+	height: 80%;
+	width: 90%;
+	text-align: center;
+	border-radius: 12px;
+	margin-top: 75px;
+	box-shadow: 10px 10px 5px 0px rgba(0, 0, 0, 0.75);
+	-webkit-box-shadow: 10px 10px 5px 0px rgba(0, 0, 0, 0.75);
+	-moz-box-shadow: 10px 10px 5px 0px rgba(0, 0, 0, 0.75);
+}
+
+.success-icon {
+	height: 200px;
+	width: 200px;
+	background-color: aquamarine;
+	border-radius: 50%;
+	border-style: solid;
+	border-width: 5px;
+	border-color: white;
+	margin-top: -60px;
+}
+
+.imgbabey {
+	background-size: cover;
+	width: 200px;
+	height: 180px;
+	margin-left: 20px;
+}
+
+.success-item {
+	text-align: center;
+}
+
+.centery {
+	display: flex;
+	justify-content: center;
+}
+
+.fonty {
+	font-family: "Lucida Sans Unicode", "Lucida Grande", sans-serif !important;
+	font-size: 22px;
+}
+
+.button-30 {
+	align-items: center;
+	appearance: none;
+	background-color: #FCFCFD;
+	border-radius: 4px;
+	border-width: 0;
+	box-shadow: rgba(45, 35, 66, 0.4) 0 2px 4px, rgba(45, 35, 66, 0.3) 0 7px 13px -3px, #D6D6E7 0 -3px 0 inset;
+	box-sizing: border-box;
+	color: #36395A;
+	cursor: pointer;
+	display: inline-flex;
+	font-family: "JetBrains Mono", monospace;
+	height: 48px;
+	justify-content: center;
+	line-height: 1;
+	list-style: none;
+	overflow: hidden;
+	padding-left: 16px;
+	padding-right: 16px;
+	position: relative;
+	text-align: left;
+	text-decoration: none;
+	transition: box-shadow .15s, transform .15s;
+	user-select: none;
+	-webkit-user-select: none;
+	touch-action: manipulation;
+	white-space: nowrap;
+	will-change: box-shadow, transform;
+	font-size: 18px;
+}
+
+.button-30:focus {
+	box-shadow: #D6D6E7 0 0 0 1.5px inset, rgba(45, 35, 66, 0.4) 0 2px 4px, rgba(45, 35, 66, 0.3) 0 7px 13px -3px, #D6D6E7 0 -3px 0 inset;
+}
+
+.button-30:hover {
+	box-shadow: rgba(45, 35, 66, 0.4) 0 4px 8px, rgba(45, 35, 66, 0.3) 0 7px 13px -3px, #D6D6E7 0 -3px 0 inset;
+	transform: translateY(-2px);
+}
+
+.button-30:active {
+	box-shadow: #D6D6E7 0 3px 7px inset;
+	transform: translateY(2px);
+}
+
+.overdussy {
+	width: 500px;
+	height: 80%;
+	background-color: rgb(54, 7, 163);
+	padding: 20px;
+	border-radius: 12px;
+	box-shadow: 10px 10px 5px 0px rgba(0, 0, 0, 0.75);
+	-webkit-box-shadow: 10px 10px 5px 0px rgba(0, 0, 0, 0.75);
+	-moz-box-shadow: 10px 10px 5px 0px rgba(0, 0, 0, 0.75);
+}
+
+.icon-babel {
+	margin-bottom: 340px;
+	width: 500px;
+	height: 150px;
+}
