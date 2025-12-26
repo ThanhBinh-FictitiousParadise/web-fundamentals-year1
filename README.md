@@ -15,6 +15,9 @@ Status: Learning project
 - HTML / CSS
 - MySQL
 
+📌 Demo Video:
+▶️ [Watch Demo video] (https://drive.google.com/file/d/1YpAelvv9Gk94EUn5pAZYXvtmN65sbXZ-/view?usp=sharing)
+
 📌 How to Run
 1. Import the provided .sql file into your database (e.g. using phpMyAdmin).
 2. Move the project folder into your web server directory:
